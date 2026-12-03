@@ -1,104 +1,4 @@
 {
-  "vaults": [
-    {
-      "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
-      "approvedPools": [],
-      "scriptHash": "4b6a5834dee29416b69b8840c8dc6986b1ec21e331d91355df8541a6",
-      "stakeAddress": "stake_test17p9k5kp5mm3fg94knwyypjxudxrtrmppuvcajy64m7z5rfsu8p5x3",
-      "compiler": "Aiken v1.1.24+bacbeb3",
-      "plutus": "v3",
-      "txHash": "8856232a1e84533f32dd3937c55af58a21c30c7de1dd18aaed1ca4f06cf0f1e5",
-      "createdAt": "2026-10-27T13:52:37.000Z",
-      "mint": {
-        "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d54b6a5834dee29416b69b8840c8dc6986b1ec21e331d91355df8541a6",
-        "txHash": "fc94063324a6ab05b2244138e649ce6ff68e56c4b7a823ce565b63dde3366589",
-        "path": "delegate",
-        "mintedAt": "2026-10-27T17:53:09.274Z"
-      }
-    },
-    {
-      "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
-      "approvedPools": [],
-      "scriptHash": "171bb46587cb84d1382a3d5524befdd87815e80d3cb0c4b4c623e73a",
-      "stakeAddress": "stake_test17qt3hdr9sl9cf5fc9g742f97lhv8s90gp57tp395cc37wws8t0qvk",
-      "compiler": "Aiken v1.1.24+bacbeb3",
-      "plutus": "v3",
-      "txHash": "0c669ffbba62b52cd228dbbb3707d07c8d7bb74bf11d894ea8c9b870be0730ce",
-      "createdAt": "2026-10-27T14:21:24.984Z",
-      "mint": {
-        "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5171bb46587cb84d1382a3d5524befdd87815e80d3cb0c4b4c623e73a",
-        "txHash": "65f6f21df4e30b69fa324d79e2cc1c13b4c7e8028ba8d9ee7215fbdcc2c38ef9",
-        "path": "delegate",
-        "mintedAt": "2026-10-27T17:53:37.673Z"
-      }
-    },
-    {
-      "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
-      "approvedPools": [
-        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
-      ],
-      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
-      "stakedAddress": "addr_test1yz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7aflhmqqc6097upj8y3axrxq9cfdeq6xpg4w05vxkxkjrnsx9wnux",
-      "stakedLovelace": "1000000000",
-      "scriptHash": "a9fdf600634f2fb8191c91e9866017096e41a3051573e8c358d690e7",
-      "stakeAddress": "stake_test17z5lmasqvd8jlwqerjg7npnqzuykusdrq52h86xrtrtfpec8kxgrn",
-      "compiler": "Aiken v1.1.24+bacbeb3",
-      "plutus": "v3",
-      "txHash": "26c24df02f68520e8fe0ca671d5947ae351fc42c71d61c9c79c4ab2bf0f6ac75",
-      "createdAt": "2026-10-27T14:23:50.086Z",
-      "mint": {
-        "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5a9fdf600634f2fb8191c91e9866017096e41a3051573e8c358d690e7",
-        "txHash": "de8cbe855e6aed269d83c3c0855b00de06ee958726b073bb5c2342b48c6d7ccb",
-        "path": "delegate",
-        "mintedAt": "2026-10-27T17:54:29.428Z"
-      }
-    },
-    {
-      "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
-      "approvedPools": [
-        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
-      ],
-      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
-      "scriptHash": "64cd043911026c13bc0c1457ee85d6a53b1b30d243c0c16f611a4a82",
-      "stakeAddress": "stake_test17pjv6ppezypxcyaups290m5966jnkxes6fpupst0vydy4qs3ad80e",
-      "compiler": "Aiken v1.1.24+bacbeb3",
-      "plutus": "v3",
-      "txHash": "a9322be2e634d72c53b3975ec0c9d5a4d190cd49a99e3c3a53e5729b502b3409",
-      "createdAt": "2026-10-27T17:56:41.905Z",
-      "mint": {
-        "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d564cd043911026c13bc0c1457ee85d6a53b1b30d243c0c16f611a4a82",
-        "txHash": "a9322be2e634d72c53b3975ec0c9d5a4d190cd49a99e3c3a53e5729b502b3409",
-        "path": "register-and-delegate",
-        "mintedAt": "2026-10-27T17:56:41.906Z"
-      }
-    },
-    {
-      "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
-      "approvedPools": [
-        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9",
-        "74f5dd2551c2c0fd71aebb95e1f58d0b742c0fd2ff1712644f709bdc"
-      ],
-      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
-      "scriptHash": "2146984b1927fb5d0cc7b65b8282e4dd210f13d6787dbaab9ae67a5b",
-      "stakeAddress": "stake_test17qs5dxztrynlkhgvc7m9hq5zunwjzrcn6eu8mw4tntn85kc8mz775",
-      "compiler": "Aiken v1.1.24+bacbeb3",
-      "plutus": "v3",
-      "txHash": "7ac391bd393f7320dfc56d0b250dc521850b401ae4b8e6fb8e56c80f6312a135",
-      "createdAt": "2026-10-27T17:59:43.510Z",
-      "mint": {
-        "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d52146984b1927fb5d0cc7b65b8282e4dd210f13d6787dbaab9ae67a5b",
-        "txHash": "7ac391bd393f7320dfc56d0b250dc521850b401ae4b8e6fb8e56c80f6312a135",
-        "path": "delegate",
-        "griefTxHash": "36c297d04fb23471af3f88bb265b4e985e61fc1b00c99ca8da52675e10263cb2",
-        "mintedAt": "2026-10-27T17:59:43.510Z"
-      }
-    }
-  ],
-  "vaultMint": {
-    "policyId": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5",
-    "compiler": "Aiken v1.1.24+bacbeb3",
-    "plutus": "v3"
-  },
   "lending": {
     "scriptHash": "6da5aca7a6786b4be87a664c14d57c04347ead46dffedcbec140b568",
     "log": [
@@ -177,6 +77,301 @@
         "tUSD": 50.010001,
         "txHash": "13f43bf189d603383d61aa3d083c09eef4607619007e43d869271427717e7517",
         "at": "2026-11-12T14:18:19.000Z"
+      },
+      {
+        "action": "deposit",
+        "script": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+        "vault": "5513b77a5b90c4ef1073f583e793490672e6c46f8a6b1265af70068a",
+        "txHash": "c29b8e3894751890703182fae366d3955396f6eded001e714ad161b497faf6dc",
+        "at": "2026-11-14T08:13:51.521Z"
+      },
+      {
+        "action": "borrow",
+        "script": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+        "vault": "5513b77a5b90c4ef1073f583e793490672e6c46f8a6b1265af70068a",
+        "tUSD": 500,
+        "txHash": "1a55671df7840a69374ae5ee8be3747a2b19bd181ffe3f64fa1ae7ee3930bdd1",
+        "at": "2026-11-14T08:15:04.810Z"
+      },
+      {
+        "action": "move",
+        "script": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+        "vault": "5513b77a5b90c4ef1073f583e793490672e6c46f8a6b1265af70068a",
+        "txHash": "97593c3c5e38fa165bf32a078e91fe628590223991d02d059c1522e2454d0282",
+        "at": "2026-11-14T08:42:39.911Z"
+      },
+      {
+        "action": "repay",
+        "script": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+        "vault": "44c791b709a6d0214bafaf82d8df25f4b8e410d47cd295b4431fac91",
+        "tUSD": 500.00564,
+        "txHash": "55bac18af227d460b0a81714a20c74b0c3d04463b639cee8ca0afc7044e37dfa",
+        "at": "2026-11-14T09:13:59.664Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+        "vault": "44c791b709a6d0214bafaf82d8df25f4b8e410d47cd295b4431fac91",
+        "txHash": "ee03bf3f555dc5a853a4941fa9f878c52efb904bac8538985eee85885255a62d",
+        "at": "2026-11-14T09:15:43.874Z"
+      },
+      {
+        "action": "deposit",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+        "txHash": "c1aa9890eb4a3ea65353f9639efdda54a568f730fe2b1e93593e204695a4d6df",
+        "at": "2026-11-14T09:19:39.757Z"
+      },
+      {
+        "action": "borrow",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+        "tUSD": 500,
+        "txHash": "aefc71c54941b3f40498804b37b4f879c2da71b448cc8b46446577b1e1c1b215",
+        "at": "2026-11-14T09:20:51.777Z"
+      },
+      {
+        "action": "move",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+        "txHash": "341f19bc9ea6e22c442f39b7261bdbedf86b084a71cd17dd0ed50eb2092b0c6e",
+        "at": "2026-11-14T09:21:22.641Z"
+      },
+      {
+        "action": "claim",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "tADA": 0,
+        "strangerRefused": true,
+        "txHash": "82475ed64dd3303755b2f5e3513ed5df85bf2ead4bf3791d2a1c52f9bb7709ce",
+        "at": "2026-11-14T09:21:39.766Z"
+      },
+      {
+        "action": "claim",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+        "tADA": 0,
+        "strangerRefused": true,
+        "txHash": "29e3ab999faf8890f671a425eb3049ac819255a873a342d0e56dd11f0c7f1e45",
+        "at": "2026-11-14T09:22:29.045Z"
+      },
+      {
+        "action": "repay",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "tUSD": 500.000268,
+        "txHash": "31a49e0d6e2766b985829abc45d65249ac10e461545aaef9149a9dafcc29c613",
+        "at": "2026-11-14T09:23:08.776Z"
+      },
+      {
+        "action": "borrow",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "tUSD": 100,
+        "txHash": "c32dd5272426b2c7eb66547a468e930ff9bd1698eb720bba5464bae0b926a132",
+        "at": "2026-11-14T13:35:49.905Z"
+      },
+      {
+        "action": "adjust",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "txHash": "f07aae2b5193bf82df383473679dce785fb67ab9cc5aebe8ed36c30ab14ddce4",
+        "at": "2026-11-14T13:37:34.713Z"
+      },
+      {
+        "action": "repay",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "tUSD": 100.000061,
+        "txHash": "a7e2286d3c1a1c3bb950ae8b55a973bd36cfdcae71f679b0170a6fada0b98f75",
+        "at": "2026-11-14T13:37:56.882Z"
+      },
+      {
+        "action": "adjust",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "txHash": "8898243c6f474ee0cb499eab0a6d8c2d48c58201887852af263d55e809631444",
+        "at": "2026-11-14T13:39:27.972Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+        "vault": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+        "txHash": "621bf14335d150b6dc88f80eab5dc403a1ab891bc15da9ffd65920cc7cb8f061",
+        "at": "2026-11-19T17:18:05.316Z"
+      },
+      {
+        "action": "deposit",
+        "script": "dca283da27eb1e6fcd393e8a9063381ef15309e693384ccc90f01df3",
+        "vault": "e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+        "txHash": "c4ceb411c1e5edb9d22afcfea52c31575926daafd2942293e24fb41f48166a84",
+        "at": "2026-11-19T17:31:42.143Z"
+      },
+      {
+        "action": "borrow",
+        "script": "dca283da27eb1e6fcd393e8a9063381ef15309e693384ccc90f01df3",
+        "vault": "e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+        "tUSD": 55,
+        "txHash": "4b3e8d8f4a2741d2484c96bac164cfc7ab10a1dbea034b402f8c9e04d3e3b83d",
+        "at": "2026-11-19T17:32:56.595Z"
+      },
+      {
+        "action": "repay",
+        "script": "dca283da27eb1e6fcd393e8a9063381ef15309e693384ccc90f01df3",
+        "vault": "e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+        "tUSD": 27.503471,
+        "txHash": "a4852f61b64bf55cb96f3c370fdc0f5e4f5b715ccdf570a9dc124f9d46b38b2d",
+        "at": "2026-11-20T04:38:31.145Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "dca283da27eb1e6fcd393e8a9063381ef15309e693384ccc90f01df3",
+        "vault": "e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+        "txHash": "e738110e7ebf84ba7f95bebf984d00c6f171b225620fb9b05c39b750ad912f4e",
+        "at": "2026-11-20T04:40:20.682Z"
+      },
+      {
+        "action": "deposit",
+        "script": "0a0ca2a8f983a578ace6e775912e4c97043bb2c0ca3cea0d66191f0d",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "1b289e66f7d8ef5bdebe0b6e2ba185b9c57fb4b9b7dbdef52966342db74e18c1",
+        "at": "2026-11-20T17:16:58.157Z"
+      },
+      {
+        "action": "borrow",
+        "script": "0a0ca2a8f983a578ace6e775912e4c97043bb2c0ca3cea0d66191f0d",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "tUSD": 2,
+        "txHash": "5c5dd08538574e87e8034c4fb8553b4ae15e69b7a0c5c1e1966f8e8fa7d159d0",
+        "at": "2026-11-20T17:17:19.683Z"
+      },
+      {
+        "action": "repay",
+        "script": "0a0ca2a8f983a578ace6e775912e4c97043bb2c0ca3cea0d66191f0d",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "tUSD": 2.000001,
+        "txHash": "d5d21f4455ac56409ee753d22615c9cbbbd469b8082b3374d103803958674b8d",
+        "at": "2026-11-20T17:18:51.745Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "0a0ca2a8f983a578ace6e775912e4c97043bb2c0ca3cea0d66191f0d",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "5625586d8fd643278763299becb71bf71563f0a595756eede97ca9e81be02d12",
+        "at": "2026-11-20T17:19:40.968Z"
+      },
+      {
+        "action": "deposit",
+        "script": "273a10bbf55c87c8e81f8f375270c888fccbff28d1149007c0c510ff",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "526a6bca343f9f51efbb92cbdfeba0807107ac030be888e45cde07e5b37c6353",
+        "at": "2026-11-20T17:45:37.008Z"
+      },
+      {
+        "action": "borrow",
+        "script": "273a10bbf55c87c8e81f8f375270c888fccbff28d1149007c0c510ff",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "tUSD": 2,
+        "txHash": "42c3b03544e0f61b1455f582b579e40ae69aa2b71ec403c0e546b74ea1c2823f",
+        "at": "2026-11-20T17:46:19.876Z"
+      },
+      {
+        "action": "repay",
+        "script": "273a10bbf55c87c8e81f8f375270c888fccbff28d1149007c0c510ff",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "tUSD": 2.000001,
+        "txHash": "30b639adf450e82055e6a496df24a5262eb983cb4bf1cfb3bf190700024bc777",
+        "at": "2026-11-20T17:47:21.096Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "273a10bbf55c87c8e81f8f375270c888fccbff28d1149007c0c510ff",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "c11572fd9553998fc20c88df3af0476ae2f5ffb41441748f971d4edea4e2da72",
+        "at": "2026-11-20T17:48:52.834Z"
+      },
+      {
+        "action": "deposit",
+        "script": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "07b94a71f2dd726b70af961f37ce3eedbd92ae41de1db94fe1b70e1ec89dff4c",
+        "at": "2026-11-22T20:54:13.096Z"
+      },
+      {
+        "action": "borrow",
+        "script": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 10,
+        "txHash": "bbe130112dd1b9702f3d792e78702adcc4ca8d1fcc4dcd252fb2196fe3e4c77c",
+        "at": "2026-11-22T20:55:37.170Z"
+      },
+      {
+        "action": "repay",
+        "script": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 4,
+        "txHash": "d58c136fc34efa1e087ff7af7ed7c5e2943e99116595cc156ca74c892c69ff91",
+        "at": "2026-11-22T20:56:15.877Z"
+      },
+      {
+        "action": "repay",
+        "script": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 1.500004,
+        "txHash": "d6dae7c3d9d95629bbdddc41b8028801c82d9c40a0f25d17d078e403a1fc037a",
+        "at": "2026-11-22T21:04:52.505Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "0465bca812fc98cb4b10c18d21253511eeacddc5ed45af1d2a3e2eecfe2543de",
+        "at": "2026-11-22T21:06:13.719Z"
+      },
+      {
+        "action": "deposit",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "305afc47a3f6858284b160c53812da81fdcdd7be72fb787485a8807348d41345",
+        "at": "2026-11-23T09:20:01.824Z"
+      },
+      {
+        "action": "borrow",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 15,
+        "txHash": "f7cea9b35418e0c1b245ebb250fed1cf5a6ce7868e98d1454a529beb74af6fe6",
+        "at": "2026-11-23T09:21:54.722Z"
+      },
+      {
+        "action": "accrue",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "0ada6d5eb0dd3e4350f98f673921b3b7309c71306c60231c4cf30f16ab96a450",
+        "at": "2026-11-23T09:23:54.671Z"
+      },
+      {
+        "action": "repay",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 5,
+        "txHash": "0986bd164a6e475a0785479a0ebe5fbc6c8b4f5dcebc7bed8e4bf7bddc537745",
+        "at": "2026-11-23T09:24:14.087Z"
+      },
+      {
+        "action": "repay",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "USDCx": 10.000373,
+        "txHash": "9498bb9f305d964fa33fe4c9d9dd6169b7710933e5fae133020453a890ca7f4f",
+        "at": "2026-11-23T17:12:10.388Z"
+      },
+      {
+        "action": "withdraw",
+        "script": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "ebc14d329569ac9cc270ced5dc6f0371dcc63ec31e65de755abc72b41f201854",
+        "at": "2026-11-23T17:13:20.177Z"
       }
     ]
   },
@@ -211,46 +406,1335 @@
         }
       ],
       "supersededBy": "lending fix 0cf82ff (positions with negative debt are refused)"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c32"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4532"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 5000,
+        "rateBps": 1000
+      },
+      "lendingHash": "59cb7805baecb81095d3577c9cc1052131ec4af86a1c1507781044df",
+      "poolHash": "ed328ad3cfa66e0471e24afa7ed381f186b8da17bf2fa4abca25f500",
+      "poolAddress": "addr_test1wrkn9zkne7nxupr3uf905lkns8ccdwx6z7ljlf9tegjl2qqxmhkka",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "3d3743ff6cd9f8917bef4a209169d6d0b92efbba5e81c432cfb6e407e362548f",
+          "at": "2026-11-11T20:42:21.438Z"
+        },
+        {
+          "action": "price",
+          "txHash": "69a252bf3fb30a4a10502c6480e2270feced7a9d15771338d8db60e5e33a0a51",
+          "at": "2026-11-11T23:15:03.414Z"
+        },
+        {
+          "action": "price",
+          "txHash": "0f25c5f05b6b28998623c246d298b2db5629bc95786ce8a36f641a9e449cf382",
+          "at": "2026-11-12T14:17:31.284Z"
+        }
+      ],
+      "supersededBy": "vault pair v3: one DRep and one stake pool per vault, no Always Abstain"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c33"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4533"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 5000,
+        "rateBps": 1000
+      },
+      "lendingHash": "228ab380c72477f168956e8d3379ba59905065e6345bc4af3ed611e4",
+      "poolHash": "6965aca31e76fe63759529cfa1555aac7eab082c4f123b8a52ed682f",
+      "poolAddress": "addr_test1wp5ktt9rrem0ucm4j55ulg24t2k8a2cg9383ywu22tkkstc727uam",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "bb93ba9584f082cafe235b0ed77bbfc808ccc99e928bcb91067ea61da8390f79",
+          "at": "2026-11-14T08:10:54.526Z"
+        }
+      ],
+      "supersededBy": "own account v4: each depositor's vault is their own stake script; only the owner claims its rewards"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c34"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4534"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 5000,
+        "rateBps": 1000
+      },
+      "lendingHash": "5be99b1d61af15d7355473f8368fd9662f3e00a8862dbda6758df84c",
+      "poolHash": "a1fdf87881cfed4ef443f312c4e1be8055813db566e6af6328e5ed05",
+      "poolAddress": "addr_test1wzslm7rcs8876nh5g0e3938ph6q9tqfak4nwdtmr9rj76pgx78vta",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "74228bb67f49df048570004fa4896c0ea322bda2631e4eb50cf8e21008e5a233",
+          "at": "2026-11-14T09:18:09.066Z"
+        },
+        {
+          "action": "price",
+          "txHash": "e1d9d7d43518af4e4841c6061951bcaa2395ef6219ed33d5dd2f0b84769b002f",
+          "at": "2026-11-14T13:33:35.102Z"
+        },
+        {
+          "action": "price",
+          "txHash": "4fec5831500bf7876114a330a6d24e6acba1f577a23286c517de8365c109b103",
+          "at": "2026-11-19T07:17:51.416Z"
+        }
+      ],
+      "supersededBy": "fresh deployment Nov 19, 2026: price adapter, lender book, 40% limit, keeper"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c35"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4535"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "rateBps": 1000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000
+      },
+      "lendingHash": "dca283da27eb1e6fcd393e8a9063381ef15309e693384ccc90f01df3",
+      "poolHash": "fa69cc95d92be60bdcfba3f3cdc93fe0cb2a1d98b12afed596020eec",
+      "poolAddress": "addr_test1wraxnny4my47vz7ulw3l8nwf8lsvk2sanzcj4lk4jcpqamqujy3au",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "0c1f4447494944c1b1e5a1d636993277520c122f2f6f239f0f95ef4cde5f7815",
+          "at": "2026-11-19T17:22:25.419Z"
+        },
+        {
+          "action": "open (book)",
+          "txHash": "309dc5711c76abd4474e404a911345996ab576a6765ae9c494124bf3784edd66",
+          "at": "2026-11-19T17:23:19.512Z"
+        },
+        {
+          "action": "price",
+          "txHash": "16924e8eae8fa9d9916afc739082f4f26ec047e2e925ecab493b14ac3ba2470d",
+          "at": "2026-11-19T17:33:07.537Z"
+        }
+      ],
+      "supersededBy": "Owner as a script and reward sweep (Nov 20, 2026): every vault, mint and lending hash changed"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c36"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4536"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "rateBps": 1000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000
+      },
+      "lendingHash": "b5de505d43c71205f60416c120f18ede49f9329131eaf8432f6b3b34",
+      "poolHash": "2c5c266ab24d570c1b64b2841735cf2cc72e6686469ccd70839be099",
+      "poolAddress": "addr_test1wqk9cfn2kfx4wrqmvjegg9e4eukvwtnxserfentsswd7pxgphjacv",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "92f677046e6234d30808a23c48241bd488fe582e37be1aba49c17032eda8babb",
+          "at": "2026-11-20T04:56:04.416Z"
+        },
+        {
+          "action": "open (book)",
+          "txHash": "8ee9f623230e77ee696f7337469cb2af0ed336033da714de7602e4490cf8168c",
+          "at": "2026-11-20T04:56:37.591Z"
+        }
+      ],
+      "supersededBy": "position token (audit fix, November 20, 2026): new lending, pool and book scripts"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "504f4f4c37"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4537"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "rateBps": 1000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000
+      },
+      "lendingHash": "0a0ca2a8f983a578ace6e775912e4c97043bb2c0ca3cea0d66191f0d",
+      "poolHash": "4d4826bb8bd3a96a9303373eac53c7b8e08478173187bd4f9d139602",
+      "poolAddress": "addr_test1wpx5sf4m30f6j65nqvmnatznc7uwpprczucc0020n5fevqsppl4p8",
+      "log": [
+        {
+          "action": "open",
+          "txHash": "a1c03ce6579f63045a9c27b1262656b75d24ee8b79e13eada7f5b8bbb083e5d9",
+          "at": "2026-11-20T17:15:01.202Z"
+        },
+        {
+          "action": "open (book)",
+          "txHash": "adffcd80469cffe27e54789304057fd5920563b8b1a6150a17e8b47e3459c3e9",
+          "at": "2026-11-20T17:15:34.918Z"
+        }
+      ],
+      "supersededBy": "pool and book hardening (audit fixes, November 20, 2026): pool_tokens policy, new pool and book scripts"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). tUSD and ORACLE are test tokens under a native policy signed by the test wallet; POOL and BOOK come from the pool_tokens policy bound to tokenSeed.",
+      "config": {
+        "stable": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "74555344"
+        },
+        "poolToken": {
+          "policy": "78293bb87c53519ac05d8a4dc056f95db7b57e871ac7e23dc334f220",
+          "name": "504f4f4c"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4538"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "rateBps": 1000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000,
+        "bookToken": {
+          "policy": "78293bb87c53519ac05d8a4dc056f95db7b57e871ac7e23dc334f220",
+          "name": "424f4f4b"
+        },
+        "tokenSeed": {
+          "txHash": "c6fb7ef8a302150286121451a93cbf5e10885d2f14671b8f77251d7b32e1f0ba",
+          "outputIndex": 1
+        }
+      },
+      "lendingHash": "273a10bbf55c87c8e81f8f375270c888fccbff28d1149007c0c510ff",
+      "poolHash": "26b90fa1711521d6acc020b52148c450e432c7f55f64df6cf1e1a588",
+      "poolAddress": "addr_test1wqntjrapwy2jr44vcqst2g2gc3gwgvk8740kfhmv78s6tzqad896m",
+      "bookHash": "cd81516a64e471339abb5b477bffaba20dab48aaab52983aaefd70de",
+      "poolTokensPolicy": "78293bb87c53519ac05d8a4dc056f95db7b57e871ac7e23dc334f220",
+      "log": [
+        {
+          "action": "open (test tokens and price)",
+          "txHash": "c6fb7ef8a302150286121451a93cbf5e10885d2f14671b8f77251d7b32e1f0ba",
+          "at": "2026-11-20T17:38:21.934Z"
+        },
+        {
+          "action": "open (book and shards)",
+          "txHash": "87edaf40d174a5deaeaf392f6f7408c2850c2d75cf6debc94f4470775c042c07",
+          "at": "2026-11-20T17:39:37.782Z"
+        },
+        {
+          "action": "shard",
+          "txHash": "dd08e1f75821473dad14bcf2baace7ce889261eda4b3f531f447e829c3dca304",
+          "at": "2026-11-20T17:40:57.311Z"
+        },
+        {
+          "action": "shard (book)",
+          "txHash": "c3dd26eacf827341dfb1a0d5e64c523e4d168c0ff4e86d366d6b8f1af3f7d82f",
+          "at": "2026-11-20T17:42:57.002Z"
+        }
+      ],
+      "supersededBy": "loans on USDCx"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). The stablecoin is Circle's USDCx on preprod (bridged from Sepolia USDC through xReserve). ORACLE is a test token under a native policy signed by the test wallet; POOL and BOOK come from the pool_tokens policy bound to tokenSeed.",
+      "config": {
+        "stable": {
+          "policy": "31dde3db98ad05feb688d4dbb146b3b6054e1246cbcef98c79b0bf66",
+          "name": "5553444378"
+        },
+        "poolToken": {
+          "policy": "ba4f4729db267a8003d92fd9a4f1c227ed2f765cf34c7ea1c58cc5a4",
+          "name": "504f4f4c"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c4539"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "rateBps": 1000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000,
+        "bookToken": {
+          "policy": "ba4f4729db267a8003d92fd9a4f1c227ed2f765cf34c7ea1c58cc5a4",
+          "name": "424f4f4b"
+        },
+        "tokenSeed": {
+          "txHash": "90dd82e7504bc887ccc6e0624a481a6195cf1489f2c71c901e482911c56b6414",
+          "outputIndex": 1
+        }
+      },
+      "lendingHash": "20f9e1ffa2f6d090cae28aa96996d6bd4bf3ae47b02ef8a140a89734",
+      "poolHash": "5cbed363f7892175037d67927dc44a22dec85e0135175e4cbe10c90f",
+      "poolAddress": "addr_test1wpwta5mr77yjzagr04neylwyfg3dajz7qy63whjvhcgvjrc6ur5dv",
+      "bookHash": "4be15eef7f1e5179b4f98204d6994635408c35204211a3e673fe4c6a",
+      "poolTokensPolicy": "ba4f4729db267a8003d92fd9a4f1c227ed2f765cf34c7ea1c58cc5a4",
+      "log": [
+        {
+          "action": "open (oracle token and price)",
+          "txHash": "90dd82e7504bc887ccc6e0624a481a6195cf1489f2c71c901e482911c56b6414",
+          "at": "2026-11-22T17:07:15.988Z"
+        },
+        {
+          "action": "open (book and shards)",
+          "txHash": "bf4460ff66768df1584a8f0ed7763c9e852f7edec783dda7172fcdd8b0915c10",
+          "at": "2026-11-22T17:08:42.836Z"
+        },
+        {
+          "action": "price",
+          "txHash": "b1db4388eb892e3c74b13ef0ca143b023d16de16ec9ef7f8e2cf2717fea93c24",
+          "at": "2026-11-22T20:56:30.186Z"
+        },
+        {
+          "action": "price",
+          "txHash": "4323a9fed41358998c644eb163919bed007fff1243890dedb70751ab777a504e",
+          "at": "2026-11-22T21:02:58.006Z"
+        }
+      ],
+      "supersededBy": "loans with the interest split, reserve and variable rate"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). The stablecoin is Circle's USDCx on preprod (bridged from Sepolia USDC through xReserve). ORACLE is a test token under a native policy signed by the test wallet; POOL and BOOK come from the pool_tokens policy bound to tokenSeed.",
+      "config": {
+        "stable": {
+          "policy": "31dde3db98ad05feb688d4dbb146b3b6054e1246cbcef98c79b0bf66",
+          "name": "5553444378"
+        },
+        "poolToken": {
+          "policy": "ed62114e64b44c0d62534bd3580afbfa1753595460a466efa41cf5ba",
+          "name": "504f4f4c"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c453130"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000,
+        "drepPot": "addr_test1qz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cjhystxxc9y7e7es6dpp63s7dl7qmka8gad2nxsqlvh9mq386plv",
+        "treasury": "addr_test1qz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cjhystxxc9y7e7es6dpp63s7dl7qmka8gad2nxsqlvh9mq386plv",
+        "bookToken": {
+          "policy": "ed62114e64b44c0d62534bd3580afbfa1753595460a466efa41cf5ba",
+          "name": "424f4f4b"
+        },
+        "tokenSeed": {
+          "txHash": "27434ebc4af1b2395417b3c8dbde0888deab767319d0881fcb48a30d7300fd45",
+          "outputIndex": 1
+        }
+      },
+      "lendingHash": "6c3c17048ed01498821b7854492c2608b2b86b31dcb5f5cf7a2967dc",
+      "poolHash": "c4ba161e77d689d2540465ed2c119ce83e7c1d2495e4dce3b3284c44",
+      "poolAddress": "addr_test1wrzt59s7wltgn5j5q3j76tq3nn5rulqayj27fh8rkv5yc3qhjesvp",
+      "bookHash": "7e71023cda756f3098c33f1d27ad09b2bf01c0b68be8a3eb3247b8cc",
+      "poolTokensPolicy": "ed62114e64b44c0d62534bd3580afbfa1753595460a466efa41cf5ba",
+      "log": [
+        {
+          "action": "open (oracle token and price)",
+          "txHash": "27434ebc4af1b2395417b3c8dbde0888deab767319d0881fcb48a30d7300fd45",
+          "at": "2026-11-23T09:15:49.943Z"
+        },
+        {
+          "action": "open (book and shards)",
+          "txHash": "12e57b79aaf18588d128a0d7cab78fce062cca3ca24b35c44f02e55ad1e43001",
+          "at": "2026-11-23T09:17:17.218Z"
+        },
+        {
+          "action": "sync",
+          "txHash": "6f1beb118c272d91deb1569e1495e52b08d5fdf644e077cd2c7a970b50392dd6",
+          "at": "2026-11-23T09:20:24.230Z"
+        },
+        {
+          "action": "sync",
+          "txHash": "744a7d5f75a75a93b26bb404f552ea0270834151bd5165c9a9b8c1582fc67001",
+          "at": "2026-11-23T09:22:01.981Z"
+        },
+        {
+          "action": "redeem (retire)",
+          "shares": "45000191",
+          "paid": "45000372",
+          "txHash": "37879e0e93bde842d0723f16adc74dc7d4a01db7077486d46ca8bf2db8218577",
+          "at": "2026-11-23T17:13:40.475Z"
+        },
+        {
+          "action": "redeem (retire)",
+          "shares": "24999809",
+          "paid": "24999910",
+          "txHash": "4ce5dcf42780be633a8a09769b8816323968b223dd951d580b5cdba242930413",
+          "at": "2026-11-23T17:16:33.628Z"
+        }
+      ],
+      "supersededBy": "Audit fixes: pending interest in the share price, post-transaction rate, Pyth pairing; new loans scripts"
+    },
+    {
+      "note": "Preprod test values, not proposals (open question 6). The stablecoin is Circle's USDCx on preprod (bridged from Sepolia USDC through xReserve). ORACLE is a test token under a native policy signed by the test wallet; POOL and BOOK come from the pool_tokens policy bound to tokenSeed.",
+      "config": {
+        "stable": {
+          "policy": "31dde3db98ad05feb688d4dbb146b3b6054e1246cbcef98c79b0bf66",
+          "name": "5553444378"
+        },
+        "poolToken": {
+          "policy": "499cdccccb3016afaad86f8441aec8c53f6ce409fbc72cc23e5fbdc7",
+          "name": "504f4f4c"
+        },
+        "oracleToken": {
+          "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
+          "name": "4f5241434c453131"
+        },
+        "maxAgeMs": 3600000,
+        "maxLtvBps": 4000,
+        "liqThresholdBps": 6500,
+        "liqBonusBps": 500,
+        "closeFactorBps": 5000,
+        "dustUnits": 1000000,
+        "drepPot": "addr_test1qz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cjhystxxc9y7e7es6dpp63s7dl7qmka8gad2nxsqlvh9mq386plv",
+        "treasury": "addr_test1qz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cjhystxxc9y7e7es6dpp63s7dl7qmka8gad2nxsqlvh9mq386plv",
+        "bookToken": {
+          "policy": "499cdccccb3016afaad86f8441aec8c53f6ce409fbc72cc23e5fbdc7",
+          "name": "424f4f4b"
+        },
+        "tokenSeed": {
+          "txHash": "99a77ce45319c2334c77de2465cc68e519843b5307879a70541885d66df1345f",
+          "outputIndex": 1
+        },
+        "curve": {
+          "base": 200,
+          "slope1": 800,
+          "kink": 8000,
+          "slope2": 6000
+        },
+        "drepBps": 1500,
+        "treasuryBps": 1000,
+        "reserveFloor": 1000000
+      },
+      "lendingHash": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+      "poolHash": "5200e2556fe38ce7adebe2a83e84b9dfafad98d2ec2758da0bd6290f",
+      "poolAddress": "addr_test1wpfqpcj4dl3ceeada032s05yh806ltvc6tkzwkx6p0tzjrcdvhex2",
+      "bookHash": "437b4193d2b9bd50225090e4bf43232329f838782b82a87e8554ce37",
+      "poolTokensPolicy": "499cdccccb3016afaad86f8441aec8c53f6ce409fbc72cc23e5fbdc7",
+      "log": [
+        {
+          "action": "open (oracle token and price)",
+          "txHash": "99a77ce45319c2334c77de2465cc68e519843b5307879a70541885d66df1345f",
+          "at": "2026-11-23T17:18:29.978Z"
+        },
+        {
+          "action": "open (book and shards)",
+          "txHash": "f475c91f179daec922e1ef3360fd6f013b74fa10f071310b7ccb1f6eb58a1c46",
+          "at": "2026-11-23T17:18:42.454Z"
+        },
+        {
+          "action": "position deposit",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+          "txHash": "fcc28ccf850098d850a1da56cb92be2368895b9b867736318dc38d38d2be6bd6",
+          "at": "2026-11-23T17:20:59.299Z"
+        },
+        {
+          "action": "position borrow",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+          "USDCx": 10,
+          "txHash": "8998181a3d7d6630fa99d30e98a89775907ba09b961c626d3cd905dc2cf656a7",
+          "at": "2026-11-23T17:21:51.509Z"
+        },
+        {
+          "action": "shard",
+          "txHash": "67fcd46023e12bc36ea95aa9c08cdc77d65f05f6fb5580f3a445c3fb18aed453",
+          "at": "2026-11-23T17:21:58.514Z"
+        },
+        {
+          "action": "position deposit",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+          "txHash": "3cf5cd783afb96153338a9b0c146b8ef293ea4d2e3bebdb9d5ef2354afdea6f7",
+          "at": "2026-11-23T18:54:55.636Z"
+        },
+        {
+          "action": "position deposit",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+          "txHash": "8a97c708cdcb45d0f6f5460215218cbc2d33c1a1c11dc8252d8276c4230c9576",
+          "at": "2026-11-28T04:50:37.586Z"
+        },
+        {
+          "action": "position borrow",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+          "USDCx": 8,
+          "txHash": "6a1be8ddd29e573be7f6b25e51fa024aab79ab0a1b8fa6da46e7005df44398da",
+          "at": "2026-11-28T04:51:29.137Z"
+        },
+        {
+          "action": "position deposit",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "34a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+          "txHash": "e34a29a5df43fdeac63dd2a30cc8380b73d838ac1d418c20dd1275b587a08da0",
+          "at": "2026-11-28T04:55:34.172Z"
+        },
+        {
+          "action": "position repay",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+          "USDCx": 3,
+          "txHash": "4f4df14ddbb904b9d67fd4f4be379b18631aadb4338e151fa0ed8b81f0b8fd82",
+          "at": "2026-11-28T05:00:08.847Z"
+        },
+        {
+          "action": "position repay",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "34a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+          "USDCx": 3.000004,
+          "txHash": "9a9149603a06cbf8a5f5a59632101ee1227d953e909795f3c8e457066e2c5bca",
+          "at": "2026-11-28T05:10:05.988Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "865b8ed78fc42442381b2d805ca9f4ba35553d9bdb302889b0aba1af510e993b",
+          "at": "2026-12-01T20:22:21.537Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "36f6782d1cc76c0bde889bf7bd0e8ae56ae16ad8f6c2b0c4f9984b3644c662a1",
+          "at": "2026-12-01T20:23:25.187Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "6af944c5ddb082d4da875f97e42fbde7940c3d7dc16281b2c715700855eb6509",
+          "at": "2026-12-01T20:24:26.722Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "94c05d5f5744a38e69260548c78f0516dc3ef134b87eb9263543599270a855ea",
+          "at": "2026-12-01T20:24:45.102Z"
+        },
+        {
+          "action": "position repay",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+          "USDCx": 10.008634,
+          "txHash": "ae3406fbb11f7a87eae75c1f43b6156310b1f3e68fc738cdea283148c708821a",
+          "at": "2026-12-01T20:27:20.854Z"
+        },
+        {
+          "action": "position repay",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+          "USDCx": 5.002155,
+          "txHash": "55920b44fedcc965ea4e0fa459facc984a8b200730f7e7c99381033582971ec0",
+          "at": "2026-12-01T20:28:35.887Z"
+        },
+        {
+          "action": "position withdraw",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+          "txHash": "03b824eef32ca125d1c5ad80b587b96b8adaa1281a972b93e170551ce164aef7",
+          "at": "2026-12-01T20:29:28.366Z"
+        },
+        {
+          "action": "position withdraw",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+          "txHash": "ca3f14b63fc773f65a7dd82903b0717d22c587e97950141756b59a52ee4885db",
+          "at": "2026-12-01T20:30:59.955Z"
+        },
+        {
+          "action": "position withdraw",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+          "txHash": "4e35d63adf76a5dcc412b24b1751d5b82da19c8beb28f18caf9623ae6e5ff9ed",
+          "at": "2026-12-01T20:32:10.063Z"
+        },
+        {
+          "action": "position withdraw",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "34a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+          "txHash": "bec22f8ff7b9b59328d94f742b78164d57e9690fd374fdaa63591cc49bcb54f8",
+          "at": "2026-12-01T20:32:58.391Z"
+        },
+        {
+          "action": "position withdraw",
+          "script": "cc4ac3b63c8cbe70c9d3c122480195e1c7703287e4d8179b64a6665c",
+          "vault": "36f42252b77945a260fc41cb8c3744220cd6aa23ce9bad7e05c477f0",
+          "txHash": "3edccd16bc2d4e991739921016d279176dc6a891392508644618c78d4c438a2c",
+          "at": "2026-12-01T20:33:46.691Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "c2b835a3c7d25f54673c1fed23a22006e20df5164caf6e54bf64044d2cd9f0b9",
+          "at": "2026-12-01T20:33:57.455Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "8155bbacf98b906c5f5a9e176ce882ab47b6d272d8ec0a3bf5fca06947c4e06a",
+          "at": "2026-12-01T20:34:58.315Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "48acfb5b173cc6fb4da8c6febabdd74a7116b9ca2d0ab7e617383590b552ca5a",
+          "at": "2026-12-01T20:35:17.364Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "ffa900af77cde19d24bde673250902bb0c7369d3d02b6f946f2882acc3435f0e",
+          "at": "2026-12-01T20:36:18.363Z"
+        },
+        {
+          "action": "redeem",
+          "txHash": "37911c6bf9daa411d976427edacc02634ae53fec92bcb47b93d6e25aa9fbe25c",
+          "at": "2026-12-01T20:36:38.301Z"
+        }
+      ],
+      "supersededBy": "Loans generation with the DRep pot at the drep_share payout"
+    }
+  ],
+  "vaultsHistory": [
+    {
+      "supersededBy": "vault pair v3: one DRep and one stake pool per vault, no Always Abstain",
+      "vaultMint": {
+        "policyId": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5",
+        "compiler": "Aiken v1.1.24+bacbeb3",
+        "plutus": "v3"
+      },
+      "vaults": [
+        {
+          "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+          "approvedPools": [],
+          "scriptHash": "4b6a5834dee29416b69b8840c8dc6986b1ec21e331d91355df8541a6",
+          "stakeAddress": "stake_test17p9k5kp5mm3fg94knwyypjxudxrtrmppuvcajy64m7z5rfsu8p5x3",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "8856232a1e84533f32dd3937c55af58a21c30c7de1dd18aaed1ca4f06cf0f1e5",
+          "createdAt": "2026-10-27T13:52:37.000Z",
+          "mint": {
+            "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d54b6a5834dee29416b69b8840c8dc6986b1ec21e331d91355df8541a6",
+            "txHash": "fc94063324a6ab05b2244138e649ce6ff68e56c4b7a823ce565b63dde3366589",
+            "path": "delegate",
+            "mintedAt": "2026-10-27T17:53:09.274Z"
+          }
+        },
+        {
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [],
+          "scriptHash": "171bb46587cb84d1382a3d5524befdd87815e80d3cb0c4b4c623e73a",
+          "stakeAddress": "stake_test17qt3hdr9sl9cf5fc9g742f97lhv8s90gp57tp395cc37wws8t0qvk",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "0c669ffbba62b52cd228dbbb3707d07c8d7bb74bf11d894ea8c9b870be0730ce",
+          "createdAt": "2026-10-27T14:21:24.984Z",
+          "mint": {
+            "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5171bb46587cb84d1382a3d5524befdd87815e80d3cb0c4b4c623e73a",
+            "txHash": "65f6f21df4e30b69fa324d79e2cc1c13b4c7e8028ba8d9ee7215fbdcc2c38ef9",
+            "path": "delegate",
+            "mintedAt": "2026-10-27T17:53:37.673Z"
+          }
+        },
+        {
+          "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "stakedAddress": "addr_test1yz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7aflhmqqc6097upj8y3axrxq9cfdeq6xpg4w05vxkxkjrnsx9wnux",
+          "stakedLovelace": "1000000000",
+          "scriptHash": "a9fdf600634f2fb8191c91e9866017096e41a3051573e8c358d690e7",
+          "stakeAddress": "stake_test17z5lmasqvd8jlwqerjg7npnqzuykusdrq52h86xrtrtfpec8kxgrn",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "26c24df02f68520e8fe0ca671d5947ae351fc42c71d61c9c79c4ab2bf0f6ac75",
+          "createdAt": "2026-10-27T14:23:50.086Z",
+          "mint": {
+            "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d5a9fdf600634f2fb8191c91e9866017096e41a3051573e8c358d690e7",
+            "txHash": "de8cbe855e6aed269d83c3c0855b00de06ee958726b073bb5c2342b48c6d7ccb",
+            "path": "delegate",
+            "mintedAt": "2026-10-27T17:54:29.428Z"
+          }
+        },
+        {
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "64cd043911026c13bc0c1457ee85d6a53b1b30d243c0c16f611a4a82",
+          "stakeAddress": "stake_test17pjv6ppezypxcyaups290m5966jnkxes6fpupst0vydy4qs3ad80e",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "a9322be2e634d72c53b3975ec0c9d5a4d190cd49a99e3c3a53e5729b502b3409",
+          "createdAt": "2026-10-27T17:56:41.905Z",
+          "mint": {
+            "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d564cd043911026c13bc0c1457ee85d6a53b1b30d243c0c16f611a4a82",
+            "txHash": "a9322be2e634d72c53b3975ec0c9d5a4d190cd49a99e3c3a53e5729b502b3409",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-10-27T17:56:41.906Z"
+          }
+        },
+        {
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9",
+            "74f5dd2551c2c0fd71aebb95e1f58d0b742c0fd2ff1712644f709bdc"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "2146984b1927fb5d0cc7b65b8282e4dd210f13d6787dbaab9ae67a5b",
+          "stakeAddress": "stake_test17qs5dxztrynlkhgvc7m9hq5zunwjzrcn6eu8mw4tntn85kc8mz775",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "7ac391bd393f7320dfc56d0b250dc521850b401ae4b8e6fb8e56c80f6312a135",
+          "createdAt": "2026-10-27T17:59:43.510Z",
+          "mint": {
+            "unit": "78c3ba2ad186cdba625a3f2ddfb70a540aa58585f704f30f1484f4d52146984b1927fb5d0cc7b65b8282e4dd210f13d6787dbaab9ae67a5b",
+            "txHash": "7ac391bd393f7320dfc56d0b250dc521850b401ae4b8e6fb8e56c80f6312a135",
+            "path": "delegate",
+            "griefTxHash": "36c297d04fb23471af3f88bb265b4e985e61fc1b00c99ca8da52675e10263cb2",
+            "mintedAt": "2026-10-27T17:59:43.510Z"
+          }
+        }
+      ]
+    },
+    {
+      "supersededBy": "own account v4: each depositor's vault is their own stake script; only the owner claims its rewards",
+      "vaultMint": {
+        "policyId": "df8dbc913096cda2f37a854a79b02efc28376a9c8ca772047fc6e9ed",
+        "compiler": "Aiken v1.1.24+bacbeb3",
+        "plutus": "v3"
+      },
+      "vaults": [
+        {
+          "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "5513b77a5b90c4ef1073f583e793490672e6c46f8a6b1265af70068a",
+          "stakeAddress": "stake_test17p238dm6twgvfmcsw06c8eunfyr89ekyd79xkyn94acqdzscp655k",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "0d0416c618c954f784284c1e3ebdeb2996871ed3b19ffc7f27cca6d4cc702334",
+          "createdAt": "2026-11-14T08:08:04.430Z",
+          "mint": {
+            "unit": "df8dbc913096cda2f37a854a79b02efc28376a9c8ca772047fc6e9ed5513b77a5b90c4ef1073f583e793490672e6c46f8a6b1265af70068a",
+            "txHash": "0d0416c618c954f784284c1e3ebdeb2996871ed3b19ffc7f27cca6d4cc702334",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-14T08:08:04.431Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-14T08:08:06.317Z"
+          }
+        },
+        {
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "44c791b709a6d0214bafaf82d8df25f4b8e410d47cd295b4431fac91",
+          "stakeAddress": "stake_test17pzv0ydhpxndqg2t47hc9kxlyh6t3eqs637d99d5gv06eyg7v466u",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "c9160d5b7839261fb879b02a730c8ec14dc074a1a266bad5f7543db0d21d660d",
+          "createdAt": "2026-11-14T08:08:38.481Z",
+          "mint": {
+            "unit": "df8dbc913096cda2f37a854a79b02efc28376a9c8ca772047fc6e9ed44c791b709a6d0214bafaf82d8df25f4b8e410d47cd295b4431fac91",
+            "txHash": "c9160d5b7839261fb879b02a730c8ec14dc074a1a266bad5f7543db0d21d660d",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-14T08:08:38.482Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-14T08:08:39.920Z"
+          }
+        }
+      ]
+    },
+    {
+      "supersededBy": "fresh deployment Nov 19, 2026: price adapter, lender book, 40% limit, keeper",
+      "vaultMint": {
+        "policyId": "5bc7d88964aafdeed43bc2eb3dda8eecf831e5e32315b3be0d9da8ea",
+        "compiler": "Aiken v1.1.24+bacbeb3",
+        "plutus": "v3"
+      },
+      "vaults": [
+        {
+          "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+          "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+          "stakeAddress": "stake_test17p9vk6memnfpcj90pxvz59f7q2cdp6vkfthh5sx4c89v4uczg0w8q",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "cb700cbdb6ca8dff640d03739510ecb376689a8619e5fbc649939deb8db2dfab",
+          "createdAt": "2026-11-14T09:17:18.659Z",
+          "mint": {
+            "unit": "5bc7d88964aafdeed43bc2eb3dda8eecf831e5e32315b3be0d9da8ea4acb6b79dcd21c48af09982a153e02b0d0e9964aef7a40d5c1cacaf3",
+            "txHash": "cb700cbdb6ca8dff640d03739510ecb376689a8619e5fbc649939deb8db2dfab",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-14T09:17:18.659Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-14T09:17:20.861Z"
+          }
+        },
+        {
+          "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "f76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+          "stakeAddress": "stake_test17rmkeq9cw7x25976ktxg07sqm6uzdj99h0lraxhu4fedc6q23yl4g",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "a8232c31afe661044515767676d856344f61c90170e5ea9d9be1ab5fab7c1243",
+          "createdAt": "2026-11-14T09:18:01.619Z",
+          "mint": {
+            "unit": "5bc7d88964aafdeed43bc2eb3dda8eecf831e5e32315b3be0d9da8eaf76c80b8778caa17dab2cc87fa00deb826c8a5bbfe3e9afcaa72dc68",
+            "txHash": "a8232c31afe661044515767676d856344f61c90170e5ea9d9be1ab5fab7c1243",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-14T09:18:01.620Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-14T09:18:03.170Z"
+          }
+        }
+      ]
+    },
+    {
+      "supersededBy": "Owner as a script and reward sweep (Nov 20, 2026): every vault, mint and lending hash changed",
+      "vaultMint": {
+        "policyId": "2e42dd8c70ff300776373832dc45e8647f2d03dc46ed65488eafaaa5",
+        "compiler": "Aiken v1.1.24+bacbeb3",
+        "plutus": "v3"
+      },
+      "vaults": [
+        {
+          "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+          "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+          "stakeAddress": "stake_test17r3gmz5jdj80n5ewul7mn73wqppnstnvrwjzvzwrxrgekfcafv4k0",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "86b9ff8e78763c2a48356a44b05bd2155d27dde2b9955433946ed09eb416d8fd",
+          "createdAt": "2026-11-19T17:20:32.801Z",
+          "mint": {
+            "unit": "2e42dd8c70ff300776373832dc45e8647f2d03dc46ed65488eafaaa5e28d8a926c8ef9d32ee7fdb9fa2e0043382e6c1ba42609c330d19b27",
+            "txHash": "86b9ff8e78763c2a48356a44b05bd2155d27dde2b9955433946ed09eb416d8fd",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-19T17:20:32.802Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-19T17:20:34.478Z"
+          }
+        },
+        {
+          "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+          "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+          "approvedPools": [
+            "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+          ],
+          "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+          "scriptHash": "41d03b6245bfde772ab5a5e19362db621e4280a3d73068958e5a1cce",
+          "stakeAddress": "stake_test17pqaqwmzgklauae2kkj7rymzmd3pus5q50tnq6y43edpens8cn62p",
+          "compiler": "Aiken v1.1.24+bacbeb3",
+          "plutus": "v3",
+          "txHash": "ceb955c87be45e1bb2f133fda765945fc1b48d650f21a2c9e6dbe19b8ef5cd61",
+          "createdAt": "2026-11-19T17:22:17.864Z",
+          "mint": {
+            "unit": "2e42dd8c70ff300776373832dc45e8647f2d03dc46ed65488eafaaa541d03b6245bfde772ab5a5e19362db621e4280a3d73068958e5a1cce",
+            "txHash": "ceb955c87be45e1bb2f133fda765945fc1b48d650f21a2c9e6dbe19b8ef5cd61",
+            "path": "register-and-delegate",
+            "mintedAt": "2026-11-19T17:22:17.864Z"
+          },
+          "checks": {
+            "alwaysAbstainRefused": true,
+            "otherPoolRefused": true,
+            "samePairAccepted": true,
+            "voteOnlyCreationRefused": true,
+            "at": "2026-11-19T17:22:19.285Z"
+          }
+        }
+      ]
+    }
+  ],
+  "vaults": [
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+      "approvedPools": [
+        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+      ],
+      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+      "scriptHash": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+      "stakeAddress": "stake_test17pdgfsum0n4gqwvzrzukcz89yqyg8elt8lupe9e52z2a27cxjez0c",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "cf97b7d3a7cfe159f92435e5bbeab8d4caa084300f430fb94b33001c0f3a49d1",
+      "createdAt": "2026-11-20T04:54:32.070Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c109365a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "42d074af73e55adc928aac39541335405ce9c766f35464510d4684a8376c74a1",
+        "path": "delegate (separate certificates)",
+        "mintedAt": "2026-11-23T23:45:19.539Z"
+      },
+      "mintHistory": [
+        {
+          "unit": "3674326a0f07fb515f357e5c072d10ae5344bcf6ee69db64e60305495a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+          "txHash": "cf97b7d3a7cfe159f92435e5bbeab8d4caa084300f430fb94b33001c0f3a49d1",
+          "path": "register-and-delegate",
+          "mintedAt": "2026-11-20T04:54:32.071Z"
+        }
+      ],
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-23T23:45:21.914Z"
+      }
+    },
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1y2qn0rf74zdk3u8upx2yk8un7tlts5f33uvklx96gq5a32qmwj3xg",
+      "approvedPools": [
+        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+      ],
+      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+      "scriptHash": "c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+      "stakeAddress": "stake_test17rrxzqtuz3qnxd84fwxdrmy02yl3m66t8hqx5upyhadcfeq272qtg",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "1e7e79415368bfafcc6b6e035244f7d8bed35743ec5a92df025ac5c0584ebe09",
+      "createdAt": "2026-11-20T04:55:13.526Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c10936c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+        "txHash": "f95666f7d461cb197d222595efb33de4f75b9ae28f68f2e306aa9f0e390b6374",
+        "path": "delegate (separate certificates)",
+        "mintedAt": "2026-11-23T23:44:16.653Z"
+      },
+      "mintHistory": [
+        {
+          "unit": "3674326a0f07fb515f357e5c072d10ae5344bcf6ee69db64e6030549c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+          "txHash": "1e7e79415368bfafcc6b6e035244f7d8bed35743ec5a92df025ac5c0584ebe09",
+          "path": "register-and-delegate",
+          "mintedAt": "2026-11-20T04:55:13.527Z"
+        }
+      ],
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-23T23:44:18.128Z"
+      }
+    },
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1yf3yx7ptr0hks02d7k8c8xfq58jn68nje5emscvv7a9ngpqudkpdh",
+      "approvedPools": [
+        "abf5556999c2c21e974bc52a17c83d8c6829d7c589745e3421162470"
+      ],
+      "pool": "pool1406426vectppa96tc54p0jpa335zn4793969udppzcj8qlfwech",
+      "scriptHash": "0240d81de9397f8dd43883056f782b220a58c0e794df7d9be2d757fd",
+      "stakeAddress": "stake_test17qpypkqaayuhlrw58zps2mmc9v3q5kxqu72d7lvmutt40lgsanvve",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "79ce78dd7ea7c247c87cf31f4193fb66d8d58bf491337c63cd129ccdae9334b8",
+      "createdAt": "2026-11-23T23:46:42.575Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c109360240d81de9397f8dd43883056f782b220a58c0e794df7d9be2d757fd",
+        "txHash": "79ce78dd7ea7c247c87cf31f4193fb66d8d58bf491337c63cd129ccdae9334b8",
+        "path": "register-and-delegate (separate certificates)",
+        "mintedAt": "2026-11-23T23:46:42.575Z"
+      },
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-23T23:46:44.561Z"
+      }
+    },
+    {
+      "drepId": "drep1yv4kgvp4t8l4u6rk2069fsktv8v9gv0pf0ehr9wj5a8ukdshdl8u4",
+      "approvedPools": [
+        "e27043b87f25e578a43c0d18d67e75c3e07a0d07489e29bdc75401ce"
+      ],
+      "pool": "pool1ufcy8wrlyhjh3fpup5vdvln4c0s85rg8fz0zn0w82squuwhtdhk",
+      "stakedAddress": "addr_test1yz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cdq5pkampq432pc5tgjqkpk6l7sr6xqt2s8gvadndy7naqvrq7sg",
+      "stakedLovelace": "400000000",
+      "scriptHash": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+      "stakeAddress": "stake_test17qxs2qmwass2c4qu295fqtqmd0lgparq94gr5xwkekj0f7s2vg77q",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "25122e1d396fecb52ba8a5567f43abee949727d2314baec5c44c5605dd903a1c",
+      "createdAt": "2026-11-28T04:46:52.507Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c109360d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+        "txHash": "f89d9b588c5a86090e736b32c7c87b16d656b1fc50728cdad79cbc722ddb890c",
+        "path": "delegate (separate certificates)",
+        "mintedAt": "2026-11-28T04:49:10.735Z"
+      },
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-28T04:49:12.427Z"
+      },
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b"
+    },
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1yw7n46v3kk40ejh7tjnswk9ax65m97rj74lk6wsllg8twac49pyty",
+      "approvedPools": [
+        "690943f20be4fb71ceda4277c0a4d0614b0582631f0c064a90926de6"
+      ],
+      "pool": "pool1dyy58ustunahrnk6gfmupfxsv99stqnrruxqvj5sjfk7vel02jr",
+      "scriptHash": "34a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+      "stakeAddress": "stake_test17q620kr3wm7dnqzka9svmqhq7uecg70vyu42w0l9znu09pqfjn4fd",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "7fead2583d10b03705cda0148bedc6f2fbb00d8f003a3108df322eb39507e000",
+      "createdAt": "2026-11-28T04:52:47.955Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c1093634a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+        "txHash": "7fead2583d10b03705cda0148bedc6f2fbb00d8f003a3108df322eb39507e000",
+        "path": "register-and-delegate (separate certificates)",
+        "mintedAt": "2026-11-28T04:52:47.956Z"
+      },
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-28T04:52:49.736Z"
+      }
+    },
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1ytchrruc9hdtlqsyqsga6n7nufkl4l37e5mjpwefxlh7c0q2w53s7",
+      "approvedPools": [
+        "aed891d5f266798be7cf9c76b006fe3c6ce359667aad952ddd97055a"
+      ],
+      "pool": "pool14mvfr40jveuche70n3mtqph783kwxktx02ke2twajuz455e2ul3",
+      "scriptHash": "36f42252b77945a260fc41cb8c3744220cd6aa23ce9bad7e05c477f0",
+      "stakeAddress": "stake_test17qm0ggjjkau5tgnql3quhrphgs3qe442y08fhtt7qhz80uqmkclxt",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "89cb524c783869e9a37930f79de9ec444002c0f11b35195519912a20adcd272e",
+      "createdAt": "2026-11-28T04:59:17Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c1093636f42252b77945a260fc41cb8c3744220cd6aa23ce9bad7e05c477f0",
+        "txHash": "89cb524c783869e9a37930f79de9ec444002c0f11b35195519912a20adcd272e",
+        "path": "register-and-delegate (separate certificates)",
+        "mintedAt": "2026-11-28T04:59:17Z",
+        "note": "recorded from chain: the submit call timed out after the transaction was accepted"
+      }
+    },
+    {
+      "ownerKeyHash": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "drepId": "drep1ygftjg9nrvzj0vlvcdxssagc0xllqdmwn5wk4fngq0ktjasu4jh9t",
+      "approvedPools": [
+        "85eb86b47f9f8e736e729c0176ba45cf9778e238b4452b7a6428a6e9"
+      ],
+      "pool": "pool1sh4cddrln788xmnjnsqhdwj9e7th3c3ck3zjk7ny9znwj44t8he",
+      "scriptHash": "0aa3d20e8f25cd9d2496252559d522e5b22abcad46b938accdd3c12d",
+      "stakeAddress": "stake_test17q9285sw3ujum8fyjcjj2kw4ytjmy24u44rtjw9vehfuztg96f4v8",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "txHash": "656ad2c0fba14f32a86b885479fdf172c2a2e2d72c2be4e30207a75342135f41",
+      "createdAt": "2026-11-28T09:00:16.087Z",
+      "mint": {
+        "unit": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c109360aa3d20e8f25cd9d2496252559d522e5b22abcad46b938accdd3c12d",
+        "txHash": "656ad2c0fba14f32a86b885479fdf172c2a2e2d72c2be4e30207a75342135f41",
+        "path": "register-and-delegate (separate certificates)",
+        "mintedAt": "2026-11-28T09:00:16.088Z"
+      },
+      "checks": {
+        "alwaysAbstainRefused": true,
+        "otherPoolRefused": true,
+        "samePairAccepted": true,
+        "voteOnlyCreationRefused": true,
+        "at": "2026-11-28T09:00:18.119Z"
+      }
+    }
+  ],
+  "vaultMint": {
+    "policyId": "70a48937f3fadbe0c9dcafc721cb1e943b812bc9e5e1715354c10936",
+    "compiler": "Aiken v1.1.24+bacbeb3",
+    "plutus": "v3"
+  },
+  "vaultMintHistory": [
+    {
+      "policyId": "3674326a0f07fb515f357e5c072d10ae5344bcf6ee69db64e6030549",
+      "compiler": "Aiken v1.1.24+bacbeb3",
+      "plutus": "v3",
+      "replacedAt": "2026-11-23T23:44:16.652Z"
     }
   ],
   "loans": {
-    "note": "Preprod test values, not proposals (open question 6). tUSD, POOL and ORACLE are minted under a native policy signed by the test wallet.",
+    "note": "Preprod test values, not proposals (open question 6). The stablecoin is Circle's USDCx on preprod (bridged from Sepolia USDC through xReserve). ORACLE is a test token under a native policy signed by the test wallet; POOL and BOOK come from the pool_tokens policy bound to tokenSeed.",
     "config": {
       "stable": {
-        "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
-        "name": "74555344"
+        "policy": "31dde3db98ad05feb688d4dbb146b3b6054e1246cbcef98c79b0bf66",
+        "name": "5553444378"
       },
       "poolToken": {
-        "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
-        "name": "504f4f4c32"
+        "policy": "961cc09f530682955eaa6bbb8682226a7cd7faa9be0a9eebacfd2b20",
+        "name": "504f4f4c"
       },
       "oracleToken": {
         "policy": "9212df0a6105a65475c238968bda2bfe46394c037b8f287b347fb433",
-        "name": "4f5241434c4532"
+        "name": "4f5241434c453132"
       },
       "maxAgeMs": 3600000,
-      "maxLtvBps": 5000,
-      "rateBps": 1000
+      "maxLtvBps": 4000,
+      "liqThresholdBps": 6500,
+      "liqBonusBps": 500,
+      "closeFactorBps": 5000,
+      "dustUnits": 1000000,
+      "drepPot": "addr_test1wzy3dd8k9f77ehzjv2a66pam79rhnnk4vwme2y8qte9sk4cykaysy",
+      "treasury": "addr_test1qz0su6e83x3mpxkeg59sh9qhn24x6afqxzt6vvw7ufers7cjhystxxc9y7e7es6dpp63s7dl7qmka8gad2nxsqlvh9mq386plv",
+      "bookToken": {
+        "policy": "961cc09f530682955eaa6bbb8682226a7cd7faa9be0a9eebacfd2b20",
+        "name": "424f4f4b"
+      },
+      "tokenSeed": {
+        "txHash": "2fd295cbf608fd740cd37a61a4305000586e722af47ced2b3f7147fc70d93ab3",
+        "outputIndex": 1
+      },
+      "curve": {
+        "base": 200,
+        "slope1": 800,
+        "kink": 8000,
+        "slope2": 6000
+      },
+      "drepBps": 1500,
+      "treasuryBps": 1000,
+      "reserveFloor": 1000000,
+      "bookLimits": {
+        "maxShards": 32,
+        "shareFloor": 1000000,
+        "minShard": 10000000,
+        "maxMove": 300
+      }
     },
-    "lendingHash": "59cb7805baecb81095d3577c9cc1052131ec4af86a1c1507781044df",
-    "poolHash": "ed328ad3cfa66e0471e24afa7ed381f186b8da17bf2fa4abca25f500",
-    "poolAddress": "addr_test1wrkn9zkne7nxupr3uf905lkns8ccdwx6z7ljlf9tegjl2qqxmhkka",
+    "lendingHash": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+    "poolHash": "fb964a9582be08b54e2621a0e29d2f6e23be75ecd0d80f209ed047cb",
+    "poolAddress": "addr_test1wraevj54s2lq3d2wycs6pc5a9ahz80n4angdsreqnmgy0jc5dwvu4",
+    "bookHash": "56e6ac4fe14f18c80db60f8241f5ba86413505826ce2726288f82323",
+    "poolTokensPolicy": "961cc09f530682955eaa6bbb8682226a7cd7faa9be0a9eebacfd2b20",
     "log": [
       {
-        "action": "open",
-        "txHash": "3d3743ff6cd9f8917bef4a209169d6d0b92efbba5e81c432cfb6e407e362548f",
-        "at": "2026-11-11T20:42:21.438Z"
+        "action": "open (oracle token and price)",
+        "txHash": "2fd295cbf608fd740cd37a61a4305000586e722af47ced2b3f7147fc70d93ab3",
+        "at": "2026-12-01T20:39:40.880Z"
       },
       {
-        "action": "price",
-        "txHash": "69a252bf3fb30a4a10502c6480e2270feced7a9d15771338d8db60e5e33a0a51",
-        "at": "2026-11-11T23:15:03.414Z"
+        "action": "open (book and shards)",
+        "txHash": "0a7832c871a796362b21748f6c40c96cb717ef73c6063ea71d7e279dcbf9a073",
+        "at": "2026-12-01T20:40:47.203Z"
       },
       {
-        "action": "price",
-        "txHash": "0f25c5f05b6b28998623c246d298b2db5629bc95786ce8a36f641a9e449cf382",
-        "at": "2026-11-12T14:17:31.284Z"
+        "action": "oracle-to",
+        "txHash": "11b39f16b8b930312b5348c25299094b136483ab575f510d9cfdf375f851df91",
+        "at": "2026-12-01T20:41:28.004Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "5a84c39b7cea80398218b96c08e5200883e7eb3ff81c97345095d57b",
+        "txHash": "379ea680173002f519bbe073fa8c5ab7a5023d598362cd7d3e942578521773b8",
+        "at": "2026-12-01T20:43:45.724Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+        "txHash": "7740a9398c19ef7101207b1fe6e2910ac2336848f49f77697fcbba67f1570e75",
+        "at": "2026-12-01T20:44:54.983Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "0d05036eec20ac541c5168902c1b6bfe80f4602d503a19d6cda4f4fa",
+        "txHash": "5498b130bd86db80282cafd08b877320bf6e7f180a5b97e7964133ab8607f279",
+        "at": "2026-12-01T20:45:53.768Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "34a7d87176fcd98056e960cd82e0f7338479ec272aa73fe514f8f284",
+        "txHash": "06fc6d6807f4e9c262ce70f12869e3cc15b9e2f75e3222dfff9648c28786fd20",
+        "at": "2026-12-01T20:47:13.470Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "36f42252b77945a260fc41cb8c3744220cd6aa23ce9bad7e05c477f0",
+        "txHash": "8d8ca281088e1cb8ea7d6d99d41d0fd2d212d0bc4ff0f66f384048acc4dad843",
+        "at": "2026-12-01T20:48:33.558Z"
+      },
+      {
+        "action": "position borrow",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "c661017c14413334f54b8cd1ec8f513f1deb4b3dc06a7024bf5b84e4",
+        "USDCx": 2,
+        "txHash": "9847fd11406627bbe5330f0845e47a1db55bfdcb62f5d8cab209ea1ac69c83b8",
+        "at": "2026-12-01T20:50:06.144Z"
+      },
+      {
+        "action": "position borrow",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "36f42252b77945a260fc41cb8c3744220cd6aa23ce9bad7e05c477f0",
+        "USDCx": 5,
+        "txHash": "8d2616c8fe2212638c9fc4183044fe6684a7a6c9d3d98c3b9417ab82fa2dba68",
+        "at": "2026-12-01T20:52:01.895Z"
+      },
+      {
+        "action": "position deposit",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "0aa3d20e8f25cd9d2496252559d522e5b22abcad46b938accdd3c12d",
+        "txHash": "d69c42b844e00707a283f7b7c24d16237ad742277cae313b3f0aab61ee2f4b5e",
+        "at": "2026-12-01T22:27:28.095Z"
+      },
+      {
+        "action": "position borrow",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "0aa3d20e8f25cd9d2496252559d522e5b22abcad46b938accdd3c12d",
+        "USDCx": 3,
+        "txHash": "2eb31bac4a87dbd465eeb4b209f8fedb9834564760e8eefa8ad62e31e1e1cbfb",
+        "at": "2026-12-01T22:28:11.367Z"
+      },
+      {
+        "action": "position accrue",
+        "script": "5407fb910c25519f717e4f52c3c9992d731b5692ba748ff89d2047ce",
+        "vault": "0aa3d20e8f25cd9d2496252559d522e5b22abcad46b938accdd3c12d",
+        "txHash": "7eef4e9f69e42f189bde82da709cd52716408c9a53c0d6482d8b164558854d44",
+        "at": "2026-12-02T10:05:12.270Z"
       }
     ]
+  },
+  "drepShare": {
+    "note": "Preprod test values, not proposals (open question 9). Poster: the keeper's wallet; guardian: the test wallet.",
+    "params": {
+      "stable": {
+        "policy": "31dde3db98ad05feb688d4dbb146b3b6054e1246cbcef98c79b0bf66",
+        "name": "5553444378"
+      },
+      "poolToken": {
+        "policy": "961cc09f530682955eaa6bbb8682226a7cd7faa9be0a9eebacfd2b20",
+        "name": "504f4f4c"
+      },
+      "poster": "c137e4e9a6b698dd8c895b664f1bed83f7a61925ee5eb208400ac740",
+      "guardian": "9f0e6b2789a3b09ad9450b0b94179aaa6d75203097a631dee272387b",
+      "windowMs": 86400000,
+      "claimMs": 864000000,
+      "capBps": 2000
+    },
+    "scriptHash": "8916b4f62a7decdc5262bbad07bbf14779ced563b79510e05e4b0b57",
+    "address": "addr_test1wzy3dd8k9f77ehzjv2a66pam79rhnnk4vwme2y8qte9sk4cykaysy",
+    "log": []
   }
 }

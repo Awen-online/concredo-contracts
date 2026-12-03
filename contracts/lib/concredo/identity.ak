@@ -1,4 +1,4 @@
-//// Rebuild a vault's script hash on chain from its DRep and approved pools.
+//// Rebuild a vault's script hash on chain from its owner, DRep and stake pool.
 ////
 //// Settled design item 7 says anyone can rebuild a vault's hash from the
 //// published code and parameters. This module does the same inside a script,
@@ -9,7 +9,11 @@
 //// Layout of an applied bucket_stake script (verified against
 //// applyParamsToScript in offchain/test/vault-mint.test.ts):
 ////
-////   flat   = prefix ++ chunks(cbor(drep)) ++ middle ++ chunks(cbor(pools)) ++ suffix
+////   flat   = prefix ++ chunks(cbor(holder)) ++ middle ++ chunks(cbor(pools)) ++ suffix
+////
+//// where `holder` is the owner's key hash together with the DRep. Every
+//// depositor has a stake script of their own for each DRep and pool they use,
+//// so staking rewards land in an account only they can claim.
 ////   hash   = blake2b_224(0x03 ++ cbor_bytes_header(length(flat)) ++ flat)
 ////
 //// Parameters are Data constants, and UPLC flat encodes a Data constant as the
@@ -30,6 +34,15 @@ use aiken/crypto.{ScriptHash, blake2b_224}
 use aiken/primitive/bytearray
 use cardano/address.{Credential}
 use cardano/certificate.{StakePoolId}
+
+/// Who a vault stake script belongs to and which DRep it votes through.
+/// The first parameter of bucket_stake.
+pub type Holder {
+  /// A key (approves by signing) or a script (approves by running; see
+  /// concredo/owner).
+  owner: Credential,
+  drep: Credential,
+}
 
 /// The fixed parts of the applied bucket_stake script, from the blueprint.
 pub type Template {
@@ -67,14 +80,15 @@ pub fn cbor_bytes_header(n: Int) -> ByteArray {
   }
 }
 
-/// The script hash of the bucket_stake instance for this DRep and pool list.
+/// The script hash of the bucket_stake instance for this owner, DRep and pool.
 pub fn vault_script_hash(
   template: Template,
+  owner: Credential,
   drep: Credential,
   approved_pools: List<StakePoolId>,
 ) -> ScriptHash {
   let flat = list.foldr(template.prefix, #"", bytearray.concat)
-    |> bytearray.concat(flat_chunks(cbor.serialise(drep)))
+    |> bytearray.concat(flat_chunks(cbor.serialise(Holder { owner, drep })))
     |> bytearray.concat(template.middle)
     |> bytearray.concat(flat_chunks(cbor.serialise(approved_pools)))
     |> bytearray.concat(template.suffix)

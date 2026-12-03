@@ -22,6 +22,10 @@ const drepA = bech32("drep", "aa".repeat(28));
 const drepB = bech32("drep", "bb".repeat(28));
 const own: Credential = { type: "Key", hash: "aa".repeat(28) };
 const other: Credential = { type: "Key", hash: "bb".repeat(28) };
+const OWNER_HEX = "ab".repeat(28); // the depositor a vault belongs to
+// A vault is one DRep paired with one stake pool.
+const POOL_HEX = "11".repeat(28);
+const POOL = bech32("pool", POOL_HEX);
 
 function header(n: number): string {
   if (n < 24) return (0x40 + n).toString(16);
@@ -43,9 +47,9 @@ describe("vault identity template", () => {
     const t = bucketTemplate();
     const pools = Array.from({ length: 12 }, (_, i) => i.toString(16).padStart(2, "0").repeat(28));
     for (const p of [
-      { drepId: drepA, approvedPoolKeyHashes: [] },
-      { drepId: drepB, approvedPoolKeyHashes: pools.slice(0, 1) },
-      { drepId: drepA, approvedPoolKeyHashes: pools }, // > 255 bytes of CBOR: two flat chunks
+      { ownerKeyHash: OWNER_HEX, drepId: drepA, approvedPoolKeyHashes: [] },
+      { ownerKeyHash: OWNER_HEX, drepId: drepB, approvedPoolKeyHashes: pools.slice(0, 1) },
+      { ownerKeyHash: OWNER_HEX, drepId: drepA, approvedPoolKeyHashes: pools }, // > 255 bytes of CBOR: two flat chunks
     ]) {
       const flat = rebuildFlat(t, p);
       const h = Buffer.from(blake2b(Buffer.from("03" + header(flat.length / 2) + flat, "hex"), { dkLen: 28 })).toString("hex");
@@ -55,20 +59,35 @@ describe("vault identity template", () => {
 });
 
 describe("vault creation mint", () => {
-  const params = { drepId: drepA, approvedPoolKeyHashes: [] };
+  const params = { ownerKeyHash: OWNER_HEX, drepId: drepA, approvedPoolKeyHashes: [POOL_HEX] };
 
-  it("mints with register-and-delegate to the vault's own DRep", async () => {
+  it("mints with register-and-delegate to the vault's own DRep and pool", async () => {
     const { lucid } = await setup();
     const vault = bucketIdentity(params, "Custom");
     const mint = vaultMint();
     const tx = await lucid
       .newTx()
-      .registerAndDelegate.ToDRep(vault.rewardAddress, own, Data.void())
+      .registerAndDelegate.ToPoolAndDRep(vault.rewardAddress, POOL, own, Data.void())
       .attach.CertificateValidator(vault.script)
       .mintAssets({ [mint.policyId + vault.scriptHash]: 1n }, createVaultRedeemer(params))
       .attach.MintingPolicy(mint.script)
       .complete();
     expect(await (await tx.sign.withWallet().complete()).submit()).toMatch(/^[0-9a-f]{64}$/);
+  });
+
+  it("refuses to create a vault with a DRep but no pool delegation", async () => {
+    const { lucid } = await setup();
+    const vault = bucketIdentity(params, "Custom");
+    const mint = vaultMint();
+    await expect(
+      lucid
+        .newTx()
+        .registerAndDelegate.ToDRep(vault.rewardAddress, own, Data.void())
+        .attach.CertificateValidator(vault.script)
+        .mintAssets({ [mint.policyId + vault.scriptHash]: 1n }, createVaultRedeemer(params))
+        .attach.MintingPolicy(mint.script)
+        .complete(),
+    ).rejects.toThrow(/failed script execution/);
   });
 
   it("refuses a mint with no certificate", async () => {
@@ -86,11 +105,11 @@ describe("vault creation mint", () => {
   it("refuses a token named for another vault", async () => {
     const { lucid } = await setup();
     const vault = bucketIdentity(params, "Custom");
-    const otherVault = bucketIdentity({ drepId: drepB, approvedPoolKeyHashes: [] }, "Custom");
+    const otherVault = bucketIdentity({ ownerKeyHash: OWNER_HEX, drepId: drepB, approvedPoolKeyHashes: [POOL_HEX] }, "Custom");
     const mint = vaultMint();
     await expect(
       lucid.newTx()
-        .registerAndDelegate.ToDRep(vault.rewardAddress, own, Data.void())
+        .registerAndDelegate.ToPoolAndDRep(vault.rewardAddress, POOL, own, Data.void())
         .attach.CertificateValidator(vault.script)
         .mintAssets({ [mint.policyId + otherVault.scriptHash]: 1n }, createVaultRedeemer(params))
         .attach.MintingPolicy(mint.script)
@@ -111,7 +130,7 @@ describe("vault creation mint", () => {
     // The normal create path now fails at the ledger: already registered.
     const normal = lucid
       .newTx()
-      .registerAndDelegate.ToDRep(vault.rewardAddress, own, Data.void())
+      .registerAndDelegate.ToPoolAndDRep(vault.rewardAddress, POOL, own, Data.void())
       .attach.CertificateValidator(vault.script)
       .mintAssets({ [mint.policyId + vault.scriptHash]: 1n }, createVaultRedeemer(params))
       .attach.MintingPolicy(mint.script)
@@ -122,7 +141,7 @@ describe("vault creation mint", () => {
     // The recovery path: delegate (script runs) plus mint.
     const tx = await lucid
       .newTx()
-      .delegate.VoteToDRep(vault.rewardAddress, own, Data.void())
+      .delegate.VoteToPoolAndDRep(vault.rewardAddress, POOL, own, Data.void())
       .attach.CertificateValidator(vault.script)
       .mintAssets({ [mint.policyId + vault.scriptHash]: 1n }, createVaultRedeemer(params))
       .attach.MintingPolicy(mint.script)
@@ -139,7 +158,7 @@ describe("vault creation mint", () => {
     emulator.awaitBlock(1);
     await expect(
       lucid.newTx()
-        .delegate.VoteToDRep(vault.rewardAddress, other, Data.void())
+        .delegate.VoteToPoolAndDRep(vault.rewardAddress, POOL, other, Data.void())
         .attach.CertificateValidator(vault.script)
         .mintAssets({ [mint.policyId + vault.scriptHash]: 1n }, createVaultRedeemer(params))
         .attach.MintingPolicy(mint.script)

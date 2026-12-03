@@ -9,14 +9,14 @@
 import { loadConfig } from "../src/config.js";
 import { bucketIdentity, loadBlueprint } from "../src/blueprint.js";
 
-const [drepId, pools] = process.argv.slice(2);
+const [drepId, pools, owner] = process.argv.slice(2);
 if (!drepId) {
-  console.error("usage: npm run blueprint -- drep1... [poolHex,poolHex]");
+  console.error("usage: npm run blueprint -- drep1... poolHex [ownerKeyHashHex]");
   process.exit(1);
 }
 const cfg = loadConfig();
 const bp = loadBlueprint();
-const params = { drepId, approvedPoolKeyHashes: pools ? pools.split(",") : [] };
+const params = { ownerKeyHash: owner ?? "00".repeat(28), drepId, approvedPoolKeyHashes: pools ? pools.split(",") : [] };
 const id = bucketIdentity(params, cfg.network);
 
 console.log(`compiler     : ${bp.preamble.compiler?.name} ${bp.preamble.compiler?.version}`);

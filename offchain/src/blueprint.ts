@@ -36,15 +36,26 @@ export function credentialData(c: Credential): Data {
 }
 
 export interface BucketParams {
+  ownerKeyHash: string; // hex payment key hash of the depositor who owns this vault's rewards
   drepId: string; // CIP-129 or CIP-105 drep1...
   approvedPoolKeyHashes: string[]; // hex blake2b-224 pool ids
 }
 
-/** Instantiate the bucket stake validator for one DRep. */
+/** Aiken `concredo/identity.Holder`: the owner (a credential) and the DRep. */
+export function holderData(p: BucketParams): Data {
+  return new Constr(0, [ownerData(p.ownerKeyHash), credentialData(drepIDToCredential(p.drepId))]);
+}
+
+/** An owner is a credential on chain. The tools create key owners; a script
+ *  owner (approves by running a zero withdrawal) is allowed by the contracts. */
+export function ownerData(ownerKeyHash: string): Data {
+  return credentialData({ type: "Key", hash: ownerKeyHash });
+}
+
+/** Instantiate the vault stake validator for one owner, DRep and pool. */
 export function bucketStakeScript(p: BucketParams, bp = loadBlueprint()): Script {
   const code = compiledCode("bucket_stake.bucket_stake.publish", bp);
-  const drep = drepIDToCredential(p.drepId);
-  const applied = applyParamsToScript(code, [credentialData(drep), p.approvedPoolKeyHashes]);
+  const applied = applyParamsToScript(code, [holderData(p), p.approvedPoolKeyHashes]);
   return { type: "PlutusV3", script: applied };
 }
 

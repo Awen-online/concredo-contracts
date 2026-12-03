@@ -10,18 +10,26 @@
   "scripts": {
     "tip": "tsx scripts/tip.ts",
     "utxos": "tsx scripts/tip.ts",
+    "wallet:new": "tsx scripts/gen-wallet.ts",
     "blueprint": "tsx scripts/blueprint.ts",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "drep": "tsx scripts/drep.ts",
-    "vault:create": "tsx scripts/create-vault.ts",
     "vault:check": "tsx scripts/check-vaults.ts",
     "vault:mint": "tsx scripts/mint-vault.ts",
     "position": "tsx scripts/position.ts",
-    "loans": "tsx scripts/loans.ts"
+    "drep-base": "tsx scripts/drep-base.ts",
+    "payout": "tsx scripts/payout.ts",
+    "test-drep": "tsx scripts/test-drep.ts",
+    "loans": "tsx scripts/loans.ts",
+    "keeper": "tsx scripts/keeper.ts",
+    "retire": "tsx scripts/retire.ts",
+    "record": "tsx scripts/procedure-record.ts",
+    "xreserve": "tsx scripts/xreserve-deposit.ts"
   },
   "dependencies": {
     "@lucid-evolution/lucid": "0.8.6",
+    "@noble/hashes": "1.8.0",
     "dotenv": "17.4.2"
   },
   "devDependencies": {
@@ -30,5 +38,9 @@
     "typescript": "7.0.2",
     "viem": "2.57.5",
     "vitest": "5.0.5"
-  }
+  },
+  "overrides": {
+    "ws": "8.23.0"
+  },
+  "license": "Apache-2.0"
 }

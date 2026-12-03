@@ -1,9 +1,9 @@
 // Governance reads (DRep status and votes) for the DRep pay activity gate.
 //
 // Lucid's Provider interface has no governance queries, so this is a second,
-// narrow interface with Koios and Blockfrost backends. The MVP pays DReps from
-// an attested epoch snapshot built from these reads (see docs/infrastructure.md,
-// section 5); the chain itself cannot be read for past votes from inside a script.
+// narrow interface with Koios and Blockfrost backends. A script cannot read past
+// votes, so the DRep share payout builds each epoch's record off chain from
+// public data (src/procedure.ts), posts it, and leaves it open to challenge.
 
 import type { Config } from "./config.js";
 

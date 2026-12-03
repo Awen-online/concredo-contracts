@@ -44,14 +44,17 @@ export interface Config {
 }
 
 export function loadConfig(): Config {
-  const network = (env("CARDANO_NETWORK") ?? "Preprod") as NetworkName;
-  if (network === "Mainnet") {
-    throw new Error("This scaffold refuses Mainnet. Set CARDANO_NETWORK=Preprod.");
+  const raw = env("CARDANO_NETWORK") ?? "Preprod";
+  // Case-insensitive: "mainnet" must be refused as surely as "Mainnet".
+  if (raw.trim().toLowerCase() === "mainnet") {
+    throw new Error("This code refuses Mainnet. Set CARDANO_NETWORK=Preprod.");
   }
+  const network = ({ preprod: "Preprod", preview: "Preview" } as Record<string, NetworkName>)[raw.trim().toLowerCase()];
+  if (!network) throw new Error(`Unknown CARDANO_NETWORK "${raw}". Use Preprod or Preview.`);
   const lower = network.toLowerCase();
   return {
     network,
-    // Koios needs no key, so the scaffold works out of the box.
+    // Koios needs no key, so the tools work out of the box.
     primary: providerName("CARDANO_PROVIDER", "koios")!,
     fallback: providerName("CARDANO_PROVIDER_FALLBACK"),
     koios: {

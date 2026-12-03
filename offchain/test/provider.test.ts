@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { FallbackProvider, type ChainProvider } from "../src/provider.js";
+import { FallbackProvider, submitAndConfirm, type ChainProvider } from "../src/provider.js";
 
 function fake(name: string, fail: boolean): ChainProvider {
   const boom = async () => { throw new Error(`${name} down`); };
@@ -28,5 +28,35 @@ describe("FallbackProvider", () => {
   it("surfaces the error when both fail", async () => {
     const p = FallbackProvider.wrap(fake("a", true), fake("b", true), () => {});
     await expect(p.getUtxos("addr_test1")).rejects.toThrow("b down");
+  });
+});
+
+describe("submitAndConfirm", () => {
+  const quiet = { waitMs: 50, everyMs: 5, log: () => {}, hashOf: () => "h1" };
+
+  it("returns the submit answer when it works", async () => {
+    expect(await submitAndConfirm("c", async () => "h1", async () => false, quiet)).toBe("h1");
+  });
+
+  it("finds a transaction that landed although the submit timed out", async () => {
+    let looks = 0;
+    const h = await submitAndConfirm("c", async () => { throw new Error("TimeoutException: Operation timed out after '10s'"); }, async () => ++looks >= 2, quiet);
+    expect(h).toBe("h1");
+    expect(looks).toBe(2);
+  });
+
+  it("treats 'all inputs are spent' as possibly landed", async () => {
+    const h = await submitAndConfirm("c", async () => { throw new Error("ConwayMempoolFailure \"All inputs are spent. Transaction has probably already been included\""); }, async () => true, quiet);
+    expect(h).toBe("h1");
+  });
+
+  it("reports the original error when it never shows up", async () => {
+    await expect(submitAndConfirm("c", async () => { throw new Error("timed out"); }, async () => false, quiet)).rejects.toThrow("timed out");
+  });
+
+  it("does not wait on a plain refusal", async () => {
+    let looked = false;
+    await expect(submitAndConfirm("c", async () => { throw new Error("ScriptFailure: validator returned false"); }, async () => (looked = true), quiet)).rejects.toThrow("ScriptFailure");
+    expect(looked).toBe(false);
   });
 });

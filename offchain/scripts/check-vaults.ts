@@ -15,7 +15,7 @@ import { KEYS_DIR, REPO_ROOT, loadConfig } from "../src/config.js";
 import { providerFromConfig } from "../src/provider.js";
 import { bucketIdentity } from "../src/blueprint.js";
 
-interface VaultRecord { drepId: string; approvedPools: string[]; scriptHash: string; stakeAddress: string }
+interface VaultRecord { ownerKeyHash: string; drepId: string; approvedPools: string[]; scriptHash: string; stakeAddress: string }
 
 const cfg = loadConfig();
 const net = cfg.network.toLowerCase();
@@ -34,7 +34,7 @@ const report = (ok: boolean, msg: string) => {
 };
 
 for (const v of vaults) {
-  const id = bucketIdentity({ drepId: v.drepId, approvedPoolKeyHashes: v.approvedPools }, cfg.network);
+  const id = bucketIdentity({ ownerKeyHash: v.ownerKeyHash, drepId: v.drepId, approvedPoolKeyHashes: v.approvedPools }, cfg.network);
   console.log(`\nvault ${v.scriptHash.slice(0, 12)}... (DRep ${v.drepId.slice(0, 16)}...)`);
   report(id.scriptHash === v.scriptHash, "script hash rebuilds from the blueprint and the DRep");
 
